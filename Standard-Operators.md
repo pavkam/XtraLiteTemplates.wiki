@@ -25,13 +25,63 @@ The table below lists a few sample conversions between the primitive types. *Not
 |`NaN` (Number)|`false`|"NaN"|`NaN`|[`NaN`]|
 
 ### Arithmetic Operators ###
+Arithmetic operators convert all operands to numbers beforehand. The only exception is the *Sum* (`+`) operator, which will use string concatenation if one of the operands is a `String`. The unary `+` operator can be used to convert any operand to `Number`.
 
-|Operator|Symbol|Type|Description|
-|--------|:----:|:--:|----------:|
-|Neutral|+|Unary|Operator has no effect on numeric operands. All other operand types will be converted to their numeric value|
-|Negate|-|Unary|Toggles the sign of numeric operands (positive numbers turn to negative and vice-versa). Non-numeric operands will be converted to numbers beforehand.|
-|Addition|+|Binary|If any of the operands is a string, string concatenation is performed, otherwise the operands are converted to numbers and summed.|
-|Subtraction|-|Binary|Operands are converted to numbers and subtracted.|
-|Multiplication|*|Binary|Operands are converted to numbers and multiplied.|
-|Division|/|Binary|Operands are converted to numbers and multiplied.|
-|Modulus|%|Binary|Operands are converted to numbers and the modulus operation is evaluated.|
+|Operator|Symbol|Type|
+|--------|:----:|:--:|
+|Neutral|`+`|Unary|
+|Negate|`-`|Unary|
+|Addition|`+`|Binary|
+|Subtraction|`-`|Binary|
+|Multiplication|`*`|Binary|
+|Division|`/`|Binary|
+|Modulus|`%`|Binary|
+
+### Bitwise Operators ###
+
+Bitwise operators convert the numeric operands to 32-bit integers beforehand. All non-numeric operands are initially converted to numbers and then to 32-bit integers. Hacks such as `variable >> 0` or `~~variable` can help one to convert an operand to an 32-bit integer.
+
+|Operator|Symbol|Type|
+|--------|:----:|:--:|
+|Two's Complement|`~`|Unary|
+|And|`&&`|Binary|
+|Or|`||`|Binary|
+|Exclusive Or|`^`|Binary|
+|Shift Left|`<<`|Binary|
+|Shift Right|`>>`|Binary|
+
+### Logical Operators ###
+
+Logical operators convert their operands to `Boolean` data-type beforehand.
+
+|Operator|Symbol|Type|
+|--------|:----:|:--:|
+|Not|`!`|Unary|
+|And|`&`|Binary|
+|Or|`|`|Binary|
+
+Both `&`and `|` operators support short-circuit logical evaluation.
+
+### Relational Operators ###
+
+Relational operators operate on two data-types: `String` and `Number`. If at least one of the operands is a `String`, the second is converted to `String`, and a string comparison is performed. Otherwise both operands are converted to `Number` and a numeric comparison is performed.
+
+|Operator|Symbol|Type|
+|--------|:----:|:--:|
+|Equal|`==`|Binary|
+|Not Equals|`!=`|Binary|
+|Greater Than|`>`|Binary|
+|Greater Than Or Equal|`>=`|Binary|
+|Less Than|`<`|Binary|
+|Less Than Or Equal|`=<`|Binary|
+
+### Special Operators ###
+
+|Operator|Symbol|Type|Notes|
+|--------|:----:|:--:|:----:
+|Format|`:`|Binary|Formats an operand with a given format string. Example `100.56:'N'` of `amount : 'D6'`. Format strings are standard .NET format strings that apply to their specific type.|
+|Sequence|`..`|Binary|Generates a sequence of numbers given a `min` and a `max`. Requires that `min` is less than `max`. Example: `1..20` will generate a sequence from *1* to *20* (inclusive). Useful for iterative constructs such as `{FOR EACH index IN 1..200}`|
+|New Group|`(`|Unary|Starts a new group that resets the current precedence tree. Example: `(1 + 3) * 5`.|
+|Close Group|`)`|*|Closes the current group.|
+|Group Separator|`,`|Binary|Acts as a sub-group delimiter. Example: `(1,2,3)`. If present, the group will evaluate to a sequence whose elements are each delimited sub-group. For example this is valid: `{FOR ITEM IN (var1, 100, var2 +10)}`|
+|Member Access|`.`|Binary|Retrieves the value of an object's property. Example: `"hello".Length` or `Order.Customer.FirstName`.|
