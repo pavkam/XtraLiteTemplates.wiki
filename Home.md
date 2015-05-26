@@ -9,7 +9,8 @@ After the library has been installed and references added, the easiest way to be
 
 ```c#
 var template = @"{for 1..5}{_0}!{end}";
-var result = XLTemplate.Evaluate(CodeMonkeyDialect.DefaultIgnoreCase, template, "Hello World");
+var result = XLTemplate.Evaluate(CodeMonkeyDialect.DefaultIgnoreCase, 
+    template, "Hello World");
 
 /* Will result in "Hello World!Hello World!Hello World!Hello World!Hello World!" */
 ```
