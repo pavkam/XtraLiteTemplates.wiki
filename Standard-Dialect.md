@@ -61,6 +61,13 @@ For more details see [[Standard Operators]].
 
 For more details see [[Standard Directives]].
 
+###### The following special constants are defined: ######
+* *True* with a value of `True`.
+* *False* with a value of `False`.
+* *NaN* with a value of `NaN`.
+* *Infinite* with a value of `Infinite`.
+* *Undefined* with a value of `Undefined`.
+
 ###### Un-parsed text default behavior ######
 The default is to trim excessive white-space characters for all un-parsed text. That means that all non-space characters will be replaced by space characters, and all adjacent white-spaces will be trimmed.
 
