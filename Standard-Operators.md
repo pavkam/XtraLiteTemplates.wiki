@@ -12,8 +12,8 @@ The table below lists a few sample conversions between the primitive types. *Not
 
 |Type/Type|Boolean|String|Number|Sequence|
 |-----|-------|------|------|--------|
-|`Undefined`|false|"Undefined"|0|`Undefined`|
-|false (Boolean)|false|"False"|0|[false]|
+|`Undefined`|`false`|"Undefined"|0|`Undefined`|
+|false (Boolean)|`false`|"False"|0|[false]|
 |`true` (Boolean)|`true`|"True"|1|[true]|
 |"" (String)|`false`|""|`NaN`|[]|
 |"..." (String)|`true`|"..."|`NaN`|[.,.,.]|
