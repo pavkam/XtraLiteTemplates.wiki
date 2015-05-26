@@ -2,12 +2,17 @@ This section describes the properties and behavior of the [Code Monkey Dialect](
 
 This dialect is a derivative of [[Standard Dialect]] with less emphasis on verbosity. It is designed for use by primarily be software developers (as a replacement for the good-old `String.Format`).
 
+The Code Monkey dialect is culture insensitive as to cover development-only needs. It supports three casing options:
+* Case-insensitive, all keywords, variables and properties are matched regardless of case.
+* Upper-case, all keywords are expected to be upper-case, while variables and properties are case-sensitive.
+* Lower-case, all keywords are expected to be lower-case, while variables and properties are case-sensitive.
+
 ###### Core dialect characters: ######
 * Tag start (`{`),
 * Tag end (`}`),
 * String literal start and end (`'`),
 * String literal escape (`\`),
-* Numeric literal decimal point (`culture specific`).
+* Numeric literal decimal point (`.`).
 
 To insert a literal value of `{` a sequence of two consecutive `{{` characters is required.
 
@@ -56,6 +61,15 @@ For more details see [[Standard Operators]].
 * Sequence Enumeration (`{FOR ? IN $}...{END}`).
 * Sequence Enumeration (short form) (`{FOR $}...{END}`).
 * Sequence Enumeration (with join) (`{FOR ? IN $}...{WITH}...{END}`).
+
+For more details see [[Standard Directives]].
+
+###### The following special constants are defined: ######
+* *True* with a value of `True`.
+* *False* with a value of `False`.
+* *NaN* with a value of `NaN`.
+* *Infinite* with a value of `Infinite`.
+* *Undefined* with a value of `Undefined`.
 
 For more details see [[Standard Directives]].
 
