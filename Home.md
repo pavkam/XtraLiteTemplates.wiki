@@ -17,10 +17,13 @@ or you can create an instance of `XLTemplate` and evaluate it any any given mome
 ```c#
 /* Compile */
 var template = @"{for number in list}{number * 2}{with}, {end}";
-var compiledTemplate = new XLTemplate(CodeMonkeyDialect.DefaultIgnoreCase, template);
+var compiledTemplate = new XLTemplate(
+    CodeMonkeyDialect.DefaultIgnoreCase, template);
 
 /* Evaluate */
-var variables = new Dictionary<String, Object> { { "list", new Int32[] { 1, 2, 3 } } };
+var variables = new Dictionary<String, Object> 
+    { { "list", new Int32[] { 1, 2, 3 } } };
+
 var result = compiledTemplate.Evaluate(variables);
 
 /* Will result in "2, 4, 6" */
