@@ -12,7 +12,9 @@ var template = @"{for 1..5}{_0}!{end}";
 var result = XLTemplate.Evaluate(CodeMonkeyDialect.DefaultIgnoreCase, 
     template, "Hello World");
 
-/* Will result in "Hello World!Hello World!Hello World!Hello World!Hello World!" */
+/* Will result in:
+ * "Hello World!Hello World!Hello World!Hello World!Hello World!" 
+ */
 ```
 or you can create an instance of `XLTemplate` and evaluate it any any given moment at a later time:
 ```c#
