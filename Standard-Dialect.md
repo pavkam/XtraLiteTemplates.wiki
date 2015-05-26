@@ -1,5 +1,10 @@
 This section describes the properties and behavior of the [Standard Dialect](https://github.com/pavkam/XtraLiteTemplates/blob/master/XtraLiteTemplates/Dialects/Standard/StandardDialect.cs)
 
+The Standard dialect can operate on any given culture. It supports three casing options:
+* Case-insensitive, all keywords, variables and properties are matched regardless of case.
+* Upper-case, all keywords are expected to be upper-case, while variables and properties are case-sensitive.
+* Lower-case, all keywords are expected to be lower-case, while variables and properties are case-sensitive.
+
 ###### Core dialect characters: ######
 * Tag start (`{`),
 * Tag end (`}`),
