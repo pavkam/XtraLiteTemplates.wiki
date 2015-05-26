@@ -1,6 +1,6 @@
 This section describes the standard set of operators offered by *XtraLiteTemplates* library. Please note that the standard operator set is in use by the two standard dialects: [[Standard Dialect]] and [[Code Monkey Dialect]].
 
-Any other dialect can make use of these operators by registering them with the [[Interpreter]].
+Any other dialect can make use of these operators by registering them with the [Interpreter](https://github.com/pavkam/XtraLiteTemplates/blob/master/XtraLiteTemplates/Evaluation/Interpreter.cs).
 
 ### Operands and Primitive Type ###
 The expression evaluation engine in *XtraLiteTemplates* operates on un-typed objects. In order to accommodate this
