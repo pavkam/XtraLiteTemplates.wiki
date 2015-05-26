@@ -71,8 +71,6 @@ For more details see [[Standard Directives]].
 * *Infinite* with a value of `Infinite`.
 * *Undefined* with a value of `Undefined`.
 
-For more details see [[Standard Directives]].
-
 ###### Un-parsed text default behavior ######
 The default is to trim excessive white-space characters for all un-parsed text. That means that all non-space characters will be replaced by space characters, and all adjacent white-spaces will be trimmed.
 
