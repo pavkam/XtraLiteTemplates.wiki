@@ -1,5 +1,7 @@
 ### Welcome to the **XtraLiteTemplates** wiki! ###
 
+![Logo](https://raw.githubusercontent.com/pavkam/XtraLiteTemplates/master/artwork/128px-transparent-bkg.png "Project Logo")
+
 XtraLiteTemplates is avaliable as a [NuGet package](https://www.nuget.org/packages/XtraLiteTemplates/), and should work in both `Microsoft Visual Studio 2013` and `Xamarin Studio (MonoDevelop)`.
 
 > Then, there is also the options of building the source code yourself!
