@@ -58,6 +58,7 @@ For more details see [[Standard Operators]].
 * Preserve Formatting (`{PRE}...{END}`),
 * Conditional Evaluation (`{IF $}...{END}`),
 * Conditional Evaluation with Alternative (`{IF $}...{ELSE}...{END}`),
+* Temporary Variable (`{? AS $}...{END}`).
 * Sequence Enumeration (`{FOR ? IN $}...{END}`).
 * Sequence Enumeration (short form) (`{FOR $}...{END}`).
 * Sequence Enumeration (with join) (`{FOR ? IN $}...{WITH}...{END}`).
