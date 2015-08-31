@@ -65,7 +65,7 @@ The supplied expression is added to the evaluation frame under the chosen name. 
 
 Examples: 
 * `{USING Name AS 'Johnny Bravo'}Hello, {Name}{END}` will output *"Hello, Johnny Bravo"*.
-* `{SelfObjectMembers AS GetType().GetMembers()}{FOR Member IN SelfObjectMembers}{Member}{WITH},{END}{END}` will output all members in the `Self` object
+* `{SelfObjectMembers AS GetType().GetMembers()}{FOR Member IN SelfObjectMembers}{Member}{WITH},{END}{END}` will output all members in the `Self` object.
 
 ##### Sequence Enumeration (`{FOR EACH ? IN $}...{END}`) #####
 > **`{FOR ? IN $}...{END}` in [[Code Monkey Dialect]]**
