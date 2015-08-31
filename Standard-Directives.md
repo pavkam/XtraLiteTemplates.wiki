@@ -57,6 +57,16 @@ Examples:
 * `{REPEAT 1.99 TIMES}Repeat{END}` will output *"Repeat"*. The `Number` is truncated to a 32-bit value.
 * `{REPEAT "a" TIMES}Hello{END}` will not evaluate.
 
+##### Declaring Temporary Variable (`{USING ? AS $}...{END}`) #####
+> **`{? AS $}...{END}` in [[Code Monkey Dialect]]**
+> **Not available in [[Standard Dialect]]**
+
+The supplied expression is added to the evaluation frame under the chosen name. The value becomes available to all child directives. In essence, this directive allows setting up a temporary variable.
+
+Examples: 
+* `{USING Name AS 'Johnny Bravo'}Hello, {Name}{END}` will output *"Hello, Johnny Bravo"*.
+* `{SelfObjectMembers AS GetType().GetMembers()}{FOR Member IN SelfObjectMembers}{Member}{WITH},{END}{END}` will output all members in the `Self` object
+
 ##### Sequence Enumeration (`{FOR EACH ? IN $}...{END}`) #####
 > **`{FOR ? IN $}...{END}` in [[Code Monkey Dialect]]**
 
